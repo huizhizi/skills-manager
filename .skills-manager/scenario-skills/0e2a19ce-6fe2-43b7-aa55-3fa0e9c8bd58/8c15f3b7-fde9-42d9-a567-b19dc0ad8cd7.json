@@ -6,7 +6,7 @@
   "tools": {
     "claude_code": true,
     "codex": true,
-    "easyclaw": true,
+    "easyclaw": false,
     "trae_cn": true,
     "workbuddy": true
   }
