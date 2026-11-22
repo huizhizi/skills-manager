@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c15f3b7-fde9-42d9-a567-b19dc0ad8cd7",
+  "path": "AISkills",
+  "path_key": "aiskills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,35 @@
+# Skill-generated output
+**/output/
+
+# Agent-local links and runtime tools
+.agents/
+lark-cli/
+
+# Installed dependencies and virtual environments
+**/node_modules/
+**/.venv/
+**/venv/
+
+# Python and tool caches
+**/__pycache__/
+**/*.py[cod]
+**/.cache/
+**/.pytest_cache/
+
+# Local secrets and settings
+.env
+.env.*
+**/.env
+**/.env.*
+settings.local.json
+**/settings.local.json
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/*.temp
+
+# Operating-system metadata
+**/.DS_Store
+**/Thumbs.db
+**/desktop.ini

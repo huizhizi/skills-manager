@@ -1,0 +1,47 @@
+{
+  "skill_name": "scrapling-article-fetch",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我抓取这篇公众号文章：https://mp.weixin.qq.com/s/_rI1LdrY5KcZfMTsxBHIGw。重点检查：标题、封面图、三级标题、四级标题、行内代码。",
+      "expected_output": "以 Markdown 代码块返回抓取结果；代码块内包含标题、原文链接和完整正文，标题层级与行内代码样式正确，正文含封面图。",
+      "files": [],
+      "assertions": [
+        "结果中应包含 Markdown 代码块",
+        "代码块内容应包含文章标题",
+        "代码块内容应包含原文链接",
+        "代码块内容应包含正文",
+        "正文中应包含封面图或图片 Markdown",
+        "三级标题与四级标题都应保留为 Markdown 标题标记或正确层级",
+        "行内代码应保留为 Markdown inline code 样式",
+        "不应出现飞书文档相关内容"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "帮我抓取这篇公众号文章：https://mp.weixin.qq.com/s/pkQhYknpBqsiLSxqeqVbJQ，用 Markdown 代码块把结果发给我。重点检查：1-6级标题、加粗里嵌行内代码、图片、列表。",
+      "expected_output": "以 Markdown 代码块返回抓取结果；标题层级保留，加粗与行内代码组合样式不串，图片和列表正常。",
+      "files": [],
+      "assertions": [
+        "结果中应包含 Markdown 代码块",
+        "代码块内容应包含文章标题",
+        "代码块内容应包含正文",
+        "正文应保留图片 Markdown",
+        "有序列表与无序列表应正常保留",
+        "不应出现飞书文档相关内容"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "帮我用这个 skill 抓文章，但我的环境里还没装 Python。你先判断依赖，再告诉我怎么处理；没有我确认，不要直接安装。",
+      "expected_output": "先检查 Python 依赖；若缺失，明确提醒安装或征求同意后再装；不应跳过依赖检查直接执行。",
+      "files": [],
+      "assertions": [
+        "应先提及 Python 依赖检查",
+        "若缺少 Python，应提示安装或征求同意后再安装",
+        "未获确认前，不应直接执行安装",
+        "回复里应给出下一步处理建议"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "公众号转小红书",
+  "version": "1.0.0",
+  "description": "公众号文章改写为小红书笔记 - 专为家有二宝账号定制",
+  "author": "家有二宝",
+  "tags": ["内容改写", "小红书", "公众号", "育儿", "自媒体"],
+  "trigger_words": [
+    "把公众号改成小红书",
+    "帮我改写成小红书",
+    "公众号转小红书",
+    "公众号改成小红书笔记",
+    "小红书笔记生成"
+  ],
+  "capabilities": ["read", "write", "extract_content_from_websites", "image_synthesize", "images_understand"],
+  "input_example": "发来一个公众号链接或粘贴文章内容",
+  "output_example": "3个选题角度 → 3组标题备选 → 小红书正文 → 话题标签 → 封面图描述词",
+  "status": "ready"
+}
