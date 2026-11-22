@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40d9d06a-76fa-497a-acd3-9da4ec4ede39",
+  "path": "baoyu-xhs-images",
+  "path_key": "baoyu-xhs-images",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "baoyu-xhs-images",
+    "branch": null
+  }
+}

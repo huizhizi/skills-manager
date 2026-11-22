@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1f461e4-6299-4d00-b357-6dff7083e63b",
+  "path": "lark-event",
+  "path_key": "lark-event",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-event",
+    "branch": null
+  }
+}

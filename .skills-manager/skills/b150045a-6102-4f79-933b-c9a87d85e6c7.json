@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b150045a-6102-4f79-933b-c9a87d85e6c7",
+  "path": "lark-drive",
+  "path_key": "lark-drive",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-drive",
+    "branch": null
+  }
+}

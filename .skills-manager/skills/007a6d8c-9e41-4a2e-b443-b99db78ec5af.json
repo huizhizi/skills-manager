@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "007a6d8c-9e41-4a2e-b443-b99db78ec5af",
+  "path": "lark-contact",
+  "path_key": "lark-contact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-contact",
+    "branch": null
+  }
+}

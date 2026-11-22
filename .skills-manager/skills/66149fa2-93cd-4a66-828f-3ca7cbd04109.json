@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66149fa2-93cd-4a66-828f-3ca7cbd04109",
+  "path": "lark-openapi-explorer",
+  "path_key": "lark-openapi-explorer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-openapi-explorer",
+    "branch": null
+  }
+}

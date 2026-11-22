@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3ec38c0-435e-4518-bc30-1bc3066be4c2",
+  "path": "lark-minutes",
+  "path_key": "lark-minutes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-minutes",
+    "branch": null
+  }
+}

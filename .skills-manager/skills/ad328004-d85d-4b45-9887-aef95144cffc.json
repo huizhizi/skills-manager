@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ad328004-d85d-4b45-9887-aef95144cffc",
+  "path": "baokuan-article-analysis",
+  "path_key": "baokuan-article-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "baokuan-article-analysis",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd3bc777-1c29-4eb2-8c1b-9104b4faca47",
+  "path": "review-agent",
+  "path_key": "review-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": ".system\\review-agent",
+    "branch": null
+  }
+}

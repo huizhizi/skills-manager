@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1501cc28-6bf1-45f3-920c-4775fdbba1e9",
+  "path": "frontend-design",
+  "path_key": "frontend-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "frontend-design",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c0739241-563d-4f2b-8496-83a4437819a6",
+  "path": "skill-creator",
+  "path_key": "skill-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": ".system\\skill-creator",
+    "branch": null
+  }
+}

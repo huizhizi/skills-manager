@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae1c96e1-d53a-4713-9e45-15d7a54fb2fb",
+  "path": "xiaohongshu-search",
+  "path_key": "xiaohongshu-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "xhs-hotnotes",
+    "branch": null
+  }
+}

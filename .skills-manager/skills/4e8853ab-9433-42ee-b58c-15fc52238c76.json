@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4e8853ab-9433-42ee-b58c-15fc52238c76",
+  "path": "imagegen",
+  "path_key": "imagegen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": ".system\\imagegen",
+    "branch": null
+  }
+}

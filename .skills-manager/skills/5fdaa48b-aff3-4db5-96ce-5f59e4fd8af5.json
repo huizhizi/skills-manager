@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fdaa48b-aff3-4db5-96ce-5f59e4fd8af5",
+  "path": "gzh-explosive-content-detector",
+  "path_key": "gzh-explosive-content-detector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "gzh-explosive-content-detector",
+    "branch": null
+  }
+}

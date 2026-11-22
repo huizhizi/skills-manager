@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5aa51896-f25f-495a-907c-37d2e37cca22",
+  "path": "lark-calendar",
+  "path_key": "lark-calendar",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-calendar",
+    "branch": null
+  }
+}

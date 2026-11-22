@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86b04860-a5e6-434e-bde6-ff6415cb2d75",
+  "path": "lark-workflow-standup-report",
+  "path_key": "lark-workflow-standup-report",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-workflow-standup-report",
+    "branch": null
+  }
+}

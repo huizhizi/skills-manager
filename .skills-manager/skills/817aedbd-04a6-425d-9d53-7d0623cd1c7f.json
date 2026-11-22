@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "817aedbd-04a6-425d-9d53-7d0623cd1c7f",
+  "path": "article-triple-review",
+  "path_key": "article-triple-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "article-triple-review",
+    "branch": null
+  }
+}

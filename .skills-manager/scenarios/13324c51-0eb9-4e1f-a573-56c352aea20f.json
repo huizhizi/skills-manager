@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "13324c51-0eb9-4e1f-a573-56c352aea20f",
+  "name": "agent",
+  "description": null,
+  "icon": "briefcase",
+  "sort_order": 999
+}

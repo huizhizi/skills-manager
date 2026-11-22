@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "237bacb7-47bb-414b-9125-2409ad9ba381",
+  "path": "openai-docs",
+  "path_key": "openai-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": ".system\\openai-docs",
+    "branch": null
+  }
+}

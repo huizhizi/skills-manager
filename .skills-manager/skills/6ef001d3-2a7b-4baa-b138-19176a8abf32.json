@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6ef001d3-2a7b-4baa-b138-19176a8abf32",
+  "path": "skill-installer",
+  "path_key": "skill-installer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": ".system\\skill-installer",
+    "branch": null
+  }
+}

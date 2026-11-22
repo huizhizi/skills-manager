@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3238b7dc-4371-42fb-be61-e92dd5a055db",
+  "path": "prd-writer",
+  "path_key": "prd-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "prd-writer",
+    "branch": null
+  }
+}

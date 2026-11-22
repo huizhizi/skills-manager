@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37407555-2c9b-4249-a7b7-d56e90849f3b",
+  "path": "lark-workflow-meeting-summary",
+  "path_key": "lark-workflow-meeting-summary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-workflow-meeting-summary",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "767855c8-9cf0-474e-8f05-c0231074fedd",
+  "path": "lark-shared",
+  "path_key": "lark-shared",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-shared",
+    "branch": null
+  }
+}

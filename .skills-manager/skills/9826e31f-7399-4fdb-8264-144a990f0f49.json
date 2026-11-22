@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9826e31f-7399-4fdb-8264-144a990f0f49",
+  "path": "lark-approval",
+  "path_key": "lark-approval",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-approval",
+    "branch": null
+  }
+}

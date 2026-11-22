@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7cfc138-a68f-4b86-bfb7-05bf7236212d",
+  "path": "umeng-skills-index",
+  "path_key": "umeng-skills-index",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "umeng-skills-index",
+    "branch": null
+  }
+}

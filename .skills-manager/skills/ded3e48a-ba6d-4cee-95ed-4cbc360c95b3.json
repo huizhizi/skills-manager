@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ded3e48a-ba6d-4cee-95ed-4cbc360c95b3",
+  "path": "global-content-search",
+  "path_key": "global-content-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "global-content-search",
+    "branch": null
+  }
+}

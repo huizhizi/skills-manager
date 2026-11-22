@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35f75293-6d49-48b3-bbe5-fc4dcd4a7e68",
+  "path": "plugin-creator",
+  "path_key": "plugin-creator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": ".system\\plugin-creator",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed574d84-38fb-4920-a041-9514ea6d401c",
+  "path": "xiaohongshu-redraft",
+  "path_key": "xiaohongshu-redraft",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "xiaohongshu-redraft",
+    "branch": null
+  }
+}

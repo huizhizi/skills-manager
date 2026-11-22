@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "737cb995-fcf7-4f36-a803-3e8215ad14b5",
+  "path": "writing-assistant",
+  "path_key": "writing-assistant",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "writing-assistant",
+    "branch": null
+  }
+}

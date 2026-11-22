@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64ceadbc-e96c-4fc2-8d55-9b4acf8d7926",
+  "path": "lark-attendance",
+  "path_key": "lark-attendance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-attendance",
+    "branch": null
+  }
+}

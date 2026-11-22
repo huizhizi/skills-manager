@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0b73344a-c785-4583-af26-cc0379f72499",
+  "path": "scrapling-article-fetch",
+  "path_key": "scrapling-article-fetch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "scrapling-article-fetch",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1ff04540-77ec-477d-92d7-ddfcebe1c81e",
+  "path": "wechat-official-account-layout",
+  "path_key": "wechat-official-account-layout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "space-layout-main",
+    "branch": null
+  }
+}

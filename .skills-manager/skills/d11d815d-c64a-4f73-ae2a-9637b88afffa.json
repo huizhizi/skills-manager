@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d11d815d-c64a-4f73-ae2a-9637b88afffa",
+  "path": "lark-mail",
+  "path_key": "lark-mail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "lark-mail",
+    "branch": null
+  }
+}

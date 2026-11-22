@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3432bd33-c794-4e9f-bf5b-b5daffc08653",
+  "path": "topic-planner",
+  "path_key": "topic-planner",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/huizhizi/claude-skills",
+    "subpath": "topic-planner",
+    "branch": null
+  }
+}
