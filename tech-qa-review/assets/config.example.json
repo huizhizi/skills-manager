@@ -1,0 +1,16 @@
+{
+  "database_id": "",
+  "root_node_id": "",
+  "space_id": "",
+  "thresholds": {
+    "similarity": 0.62,
+    "small_sample_size": 5,
+    "small_sample_similarity": 0.75,
+    "stale_days": 14,
+    "tag_min_freq": 2,
+    "mastery_low_ratio": 0.5,
+    "weak_category_min": 3,
+    "weak_category_ratio": 0.4,
+    "min_sample": 3
+  }
+}

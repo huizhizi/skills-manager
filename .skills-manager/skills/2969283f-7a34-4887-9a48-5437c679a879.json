@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2969283f-7a34-4887-9a48-5437c679a879",
+  "path": "prd-to-prototype",
+  "path_key": "prd-to-prototype",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

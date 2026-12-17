@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cb7d50c-8117-46a9-9372-a5031da608dc",
+  "path": "tech-qa-review",
+  "path_key": "tech-qa-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

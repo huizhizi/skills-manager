@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37383bb7-22ac-4456-b31d-3579a25dc144",
+  "path": "prd-writer",
+  "path_key": "prd-writer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

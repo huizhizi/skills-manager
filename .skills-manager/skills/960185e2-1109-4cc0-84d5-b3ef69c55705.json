@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "960185e2-1109-4cc0-84d5-b3ef69c55705",
+  "path": "socratic-outline",
+  "path_key": "socratic-outline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
